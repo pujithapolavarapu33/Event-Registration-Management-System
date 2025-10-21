@@ -1,0 +1,45 @@
+/* Center the content vertically and horizontally */
+.center-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; /* almost full viewport height */
+    text-align: center;
+}
+
+/* Style the buttons */
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
+
+/* Common button styles */
+.btn {
+    text-decoration: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #6c757d; /* grey */
+    transition: all 0.3s ease; /* smooth transition */
+}
+
+/* Primary button style */
+.btn-primary {
+    background-color: #007bff; /* blue */
+}
+
+/* Hover effects */
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    background-color: #0056b3; /* slightly darker blue for hover */
+}
+
+/* Optional: make paragraph smaller */
+.center-container p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}

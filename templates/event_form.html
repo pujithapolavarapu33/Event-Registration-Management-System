@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block title %}Register for Event{% endblock %}
+{% block content %}
+  <h2>Event Registration Form</h2>
+  <form method="post">
+    <label>Full name<br><input name="full_name" required></label>
+    <label>Phone<br><input name="phone"></label>
+    <label>Ticket type<br>
+      <select name="ticket_type" required>
+        <option value="General">General</option>
+        <option value="Student">Student</option>
+        <option value="VIP">VIP</option>
+      </select>
+    </label>
+    <label>Notes<br><textarea name="notes"></textarea></label>
+    <button type="submit">Submit Registration</button>
+  </form>
+{% endblock %}
